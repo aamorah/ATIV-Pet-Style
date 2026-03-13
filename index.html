@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet&Style</title>
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Cabeçalho usando Tailwind CSS -->
+    <header class="bg-orange-700 text-white p-4 flex justify-between items-center">
+        <div class="text-2xl font-bold">Pet&Style</div>
+        <nav>
+            <ul class="flex space-x-4">
+                <li><a href="#hero" class="hover:text-orange-950">Home</a></li>
+                <li><a href="#products" class="hover:text-orange-950">Produtos</a></li>
+                <li><a href="#testimonials" class="hover:text-orange-950">Depoimentos</a></li>
+                <li><a href="#contact" class="hover:text-orange-950">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Seção de destaque -->
+    <section id="hero" class="bg-orange-100 p-8 text-center">
+        <h1 class="text-4xl font-bold mb-4">Bem-vindo(a) à Pet&Style!</h1>
+        <p class="text-lg mb-6">Tudo para o seu pet com estilo e conforto.</p>
+        <img src="pexels-muffin-2847949.jpg" alt="Pet feliz" class="w-32 h-32 object-cover rounded-full mx-auto">
+    </section>
+    <!-- Seção de produtos -->
+    <section id="products" class="p-8">
+        <h2 class="text-3xl font-bold mb-6 text-center">Nossos Produtos</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div
+                class="bg-orange-200 p-4 pb-16 rounded-lg shadow relative transition transform hover:-translate-y-1 hover:shadow-lg duration-300">
+                <img src="pexels-aleksandar-cvetanovic-605352-1560424.jpg" alt="Caminha para pet"
+                    class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold mb-2">Caminha Conforto</h3>
+                <p class="text-orange-950 mb-2">Caminha macia e confortável para o seu pet descansar.</p>
+                <p class="text-green-600 font-bold">R$ 199,99</p>
+                <button
+                    class="bg-orange-100 hover:bg-orange-300 text-orange-950 font-bold py-2 px-4 rounded absolute bottom-4 right-4 transition duration-300 hover:scale-105">Comprar</button>
+            </div>
+            <!-- Repetir o bloco acima para outros produtos -->
+            <div
+                class="bg-orange-200 p-4 pb-16 rounded-lg shadow relative transition transform hover:-translate-y-1 hover:shadow-lg duration-300">
+                <img src="pexels-karola-g-5942484.jpg" alt="Brinquedo para pet"
+                    class="w-full h-48 object-cover object-bottom-left rounded-lg mb-4">
+                <h3 class="text-xl font-bold mb-2">Brinquedo Interativo</h3>
+                <p class="text-orange-950 mb-2">Brinquedo que estimula a mente do seu pet.</p>
+                <p class="text-green-600 font-bold">R$ 89,99</p>
+                <button
+                    class="bg-orange-100 hover:bg-orange-300 text-orange-950 font-bold py-2 px-4 rounded absolute bottom-4 right-4 transition duration-300 hover:scale-105">Comprar</button>
+            </div>
+            <div
+                class="bg-orange-200 p-4 pb-16 rounded-lg shadow relative transition transform hover:-translate-y-1 hover:shadow-lg duration-300">
+                <img src="pexels-tatiana-azatskaya-3616232.jpg" alt="Caminha para pet"
+                    class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold mb-2">Manta Felpuda</h3>
+                <p class="text-orange-950 mb-2">Manta macia e confortável para o seu pet descansar.</p>
+                <p class="text-green-600 font-bold">R$ 199,99</p>
+                <button
+                    class="bg-orange-100 hover:bg-orange-300 text-orange-950 font-bold py-2 px-4 rounded absolute bottom-4 right-4 transition duration-300 hover:scale-105">Comprar</button>
+            </div>
+            <div
+                class="bg-orange-200 p-4 pb-16 rounded-lg shadow relative transition transform hover:-translate-y-1 hover:shadow-lg duration-300">
+                <img src="pexels-shvetsa-4588019.jpg" alt="SPA para pets"
+                    class="w-full h-48 object-cover rounded-lg mb-4">
+                <h3 class="text-xl font-bold mb-2">SPA para Pets</h3>
+                <p class="text-orange-950 mb-2">Serviço de bem-estar completo para o seu pet.</p>
+                <p class="text-green-600 font-bold">R$ 150,00</p>
+                <button
+                    class="bg-orange-100 hover:bg-orange-300 text-orange-950 font-bold py-2 px-4 rounded absolute bottom-4 right-4 transition duration-300 hover:scale-105      ">Comprar</button>
+            </div>
+        </div>
+    </section>
+    <!-- Seção de depoimentos -->
+    <section id="testimonials" class="bg-orange-100 p-8 text-center">
+        <h2 class="text-3xl font-bold mb-6 text-center">Depoimentos</h2>
+        <div class="space-y-4">
+            <p class="text-orange-950 italic">"A Pet&Style tem os melhores produtos para o meu cachorro! Ele adora a
+                caminha que comprei."</p>
+            <p class="text-orange-950 italic">"O atendimento é excelente e os brinquedos são de ótima qualidade.
+                Recomendo!"</p>
+            <p class="text-orange-950 italic">"Minha gata está super feliz com os acessórios que comprei na Pet&Style.
+                Vale a pena!"</p>
+        </div>
+    </section>
+    <!-- Seção de contato -->
+    <section id="contact" class="bg-orange-700 text-amber-100 text-center p-8">
+        <h2 class="text-3xl font-bold mb-6 text-center">Contato</h2>
+        <div class="max-w-md mx-auto">
+            <p class="mb-4">E-mail: contato@petestyle.com</p>
+            <p class="mb-4">Telefone: (31) 1234-5678</p>
+        </div>
+    </section>
+</body>
+
+</html>
